@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Shewit! 👋
 
-<!--
-**itzshewit/itzshewit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- 🏆 **National Math Olympiad Winner** | Ethiopia
+- 💻 Computer Science student (Graduating Oct 2027)
+- 📊 Data Science & Machine Learning enthusiast
+- 🌱 Currently learning: Advanced ML, Deep Learning, MLOps
+- 🌍 Founder of **Eureka Academy** (8,700+ subscribers on YouTube)
 
-Here are some ideas to get you started:
+## 🔧 Technical Skills
+**Languages:** Python, SQL  
+**Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn  
+**Tools:** Git, Jupyter, VS Code, Excel  
+**Currently Learning:** PyTorch, TensorFlow, AWS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+
+
+
+
+## 📈 GitHub Stats
+!(https://github.com/itzshewit/itzshewit )
+
+## 🤝 Connect With Me
+[![LinkedIn](https://www.linkedin.com/in/shewit-gebreegziabher-1345822b6/)
+
+[![Email](mailto:itzshewit@gmail.com))
+
+---
+*"Turning data into insights, one algorithm at a time."*
