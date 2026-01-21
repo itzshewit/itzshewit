@@ -22,9 +22,9 @@
 !(https://github.com/itzshewit/itzshewit )
 
 ## 🤝 Connect With Me
-[![LinkedIn](https://www.linkedin.com/in/shewit-gebreegziabher-1345822b6/)
+https://www.linkedin.com/in/shewit-gebreegziabher-1345822b6/
 
-[![Email](mailto:itzshewit@gmail.com))
+itzshewit@gmail.com
 
 ---
 *"Turning data into insights, one algorithm at a time."*
