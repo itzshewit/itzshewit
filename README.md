@@ -4,8 +4,8 @@
 - 🏆 **National Math Olympiad Winner** | Ethiopia
 - 💻 Computer Science student (Graduating Oct 2027)
 - 📊 Data Science & Machine Learning enthusiast
-- 🌱 Currently learning: Advanced ML, Deep Learning, MLOps
-- 🌍 Founder of **Eureka Academy** (8,700+ subscribers on YouTube)
+- 🌱 Currently learning: Data Engineering, Advanced ML, Deep Learning, MLOps
+- 🌍 Founder of **Eureka Academy** (8,800+ subscribers on YouTube)
 
 ## 🔧 Technical Skills
 **Languages:** Python, SQL  
