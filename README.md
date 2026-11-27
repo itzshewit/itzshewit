@@ -1,26 +1,24 @@
 # Hi, I'm Shewit! 👋
 
-I'm a computer science student interested in data science, machine learning, and building tools that make learning more accessible.
+I'm an app developer with experience building educational mobile applications. I enjoy turning learning needs into intuitive features and reliable user experiences.
 
-## About me
-- 🏆 National Math Olympiad winner from Ethiopia
-- 🎓 Computer science student, graduating in October 2027
-- 🌱 Exploring data engineering, advanced machine learning, deep learning, and MLOps
-- 🚀 Founder of [Eureka Academy](https://www.youtube.com/), an educational channel with 8,800+ subscribers
+## Experience
+**App Developer, Luwa Academy** · November 2025–present
+- Develop and improve app features, interfaces, and learning workflows.
+- Test and debug changes, using feedback to address usability issues.
+- Work with instructors and administrators to understand requirements and prioritize updates.
+- Document components and contribute to code reviews.
 
-## Skills
-- **Languages:** Python, SQL
-- **Data science:** Pandas, NumPy, scikit-learn, Matplotlib, Seaborn
-- **Tools:** Git, Jupyter, VS Code, Excel
-- **Learning:** PyTorch, TensorFlow, AWS
+## Education
+**B.S. in Computer Science** · University of the People
+Expected September 2027
 
-## Featured projects
-- [Luwa Academy](https://github.com/itzshewit/luwa-academy) — An AI-powered, gamified educational platform for high school students.
-- [Educational Website](https://github.com/itzshewit/educational-website) — An educational website with an AI tutor.
-- [Customer Segmentation](https://github.com/itzshewit/PRODIGY_ML_Task02) — Customer segmentation with K-Means clustering and data visualization.
+## Core skills
+Requirements analysis · Mobile UI/UX design · Debugging · User testing · Code documentation
+
+## Featured project
+[Luwa Academy](https://github.com/itzshewit/luwa-academy) — An AI-powered, gamified educational platform for high school students.
 
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/shewit-gebreegziabher-1345822b6/)
 - [Email](mailto:itzshewit@gmail.com)
-
-*Turning data into insights, one algorithm at a time.*
