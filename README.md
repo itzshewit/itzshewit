@@ -10,8 +10,7 @@ I'm an app developer with experience building educational mobile applications. I
 - Document components and contribute to code reviews.
 
 ## Education
-**B.S. in Computer Science** · University of the People
-Expected September 2027
+**B.S. in Computer Science** · Expected September 2027
 
 ## Core skills
 Requirements analysis · Mobile UI/UX design · Debugging · User testing · Code documentation
